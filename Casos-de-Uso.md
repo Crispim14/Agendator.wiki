@@ -9,7 +9,7 @@ O único ator neste sistema é o próprio usuário, que utiliza o sistema de for
 ### 1. Gerenciar Agendamentos
 Realiza o gerenciamento dos atendimentos aos clientes, sendo responsável por cadastrar, modificar e excluir atendimentos.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/CarineArantes/Av3/wiki/Caso-de-Uso-Iniciar-Sistema).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Agendamentos).
 
 ### 2. Listar Agendamentos do Dia
 O sistema deve realizar a exibição dos atendimentos agendados para o dia.
