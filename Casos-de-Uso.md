@@ -14,4 +14,4 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 ### 2. Listar Agendamentos do Dia
 O sistema deve realizar a exibição dos atendimentos agendados para o dia.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/CarineArantes/Av3/wiki/Caso-de-Uso-Logar-no-Sistema).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Listar-Agendamentos-do-Dia).
