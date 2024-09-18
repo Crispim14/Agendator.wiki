@@ -5,6 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF01](https://github.c
 Usuário
 
 ## Pré-Condição
-
+O sistema deve ter sido iniciado.
 
 ## Pós-Condição
+O sistema deve voltar à tela inicial
