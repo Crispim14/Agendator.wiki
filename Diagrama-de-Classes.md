@@ -2,11 +2,10 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ![image](https://github.com/user-attachments/assets/aee239ac-d11e-4576-b78b-52fc92553354)
 
-# Pacotes
 
 ## Agendator
 
-Agrupa as classes de todo o projeto.
+Agrupa os componentes de todo o projeto.
 
 # Classes
 
@@ -85,3 +84,22 @@ Nenhuma propriedade declarada explicitamente na classe.
 ## Exibição
 
 A tela exibe um botão para adicionar um novo agendamento e uma lista de agendamentos existentes. Os agendamentos são destacados em vermelho se a data e horário já passaram, e em verde se estão futuros. Ao tocar em um agendamento, o usuário pode editá-lo.
+
+## CustomTextComponent
+Componente responsável por exibir texto estilizado em um aplicativo React Native.
+
+**Atributos Privados:**
+- `text`: O conteúdo textual a ser exibido.
+
+**Propriedades (Getters e Setters):**
+Nenhuma propriedade declarada explicitamente na classe.
+
+**Métodos:**
+
+* `render() -> JSX.Element`: Renderiza o componente com o texto passado como propriedade.
+  * **Entrada:** `text` (string) - O texto que será exibido no componente.
+  * **Retorno:** JSX Element - Um componente `<Text>` estilizado que contém o texto.
+
+## Exibição
+
+O componente exibe um texto estilizado com a cor `#E3E3E3`. O estilo é definido no objeto `styles`, que aplica a cor ao texto. Esse componente pode ser reutilizado em diferentes partes do aplicativo sempre que for necessário exibir texto com essa formatação específica.
