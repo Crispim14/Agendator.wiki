@@ -5,6 +5,8 @@ Para maiores informações sobre o requisito, consulte o [RF02](https://github.c
 Usuário
 
 ## Pré-Condição
+O sistema deve ser iniciado
 
 
 ## Pós-Condição
+Não há
