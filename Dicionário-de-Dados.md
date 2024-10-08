@@ -14,12 +14,12 @@ A seguir são descritas as tabelas a serem modeladas no banco de dados.
 
 | Nome               | Tipo                | Anulável | Mapeada | Atributos Especiais | Restrições | Descrição |
 |--------------------|---------------------|----------|---------|---------------------|------------|-----------|
-| Id       | int        | Não      | Sim     | Chave Primária, auto-incremento | Única | Identificador do agendamento|
-| name| text        | Não      | Sim     | -      | -     | Relacionado ao Nome do Cliente|
-| phone| text               | Não     | Sim     | -     | -      | Relacionado ao Telefone do Cliente |
-| date       | text                 | Não      | Sim    |    -  | -    | Relacionado a data do atendimento |
-| time | text              | Não      | Sim     | -      | - | Relacionado ao horário do atendimento |
-| service| text                 | Não     | Sim     | -    |    -       | Relacionado ao serviço que será prestado |
-| professional | text        | Não      | Sim     |        -             | -   | Relacionado ao profissional que prestará o serviço |
+| Id       | int        | Não      | Não     | Chave Primária, auto-incremento | Única | Identificador do agendamento|
+| name| text        | Não      | Não     | -      | -     | Relacionado ao Nome do Cliente|
+| phone| text               | Não     | Não | -     | -      | Relacionado ao Telefone do Cliente |
+| date       | text                 | Não      | Não|    -  | -    | Relacionado a data do atendimento |
+| time | text              | Não      | Não     | -      | - | Relacionado ao horário do atendimento |
+| service| text                 | Não     | Não | -    |    -       | Relacionado ao serviço que será prestado |
+| professional | text        | Não      | Não |        -             | -   | Relacionado ao profissional que prestará o serviço |
 
 
