@@ -28,4 +28,4 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 ### 5. Gerenciar Atendimentos
 O sistema deve realizar a exibição dos atendimentos agendados para o dia.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Listar-Agendamentos-do-Dia).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Atendimentos).
