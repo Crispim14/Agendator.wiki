@@ -16,16 +16,16 @@ O sistema deve realizar a exibição dos atendimentos agendados para o dia.
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Listar-Agendamentos-do-Dia).
 
 ### 3. Manutenção de Serviços
-O sistema deve realizar a exibição dos atendimentos agendados para o dia.
+O sistema deve realizar a manutenção dos serviços a serem prestados.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Manuten%C3%A7%C3%A3o-de-Servi%C3%A7os).
 
 ### 4. Gerenciar Colaboradores
-O sistema deve realizar a exibição dos atendimentos agendados para o dia.
+O sistema deve realizar a organização dos colaboradores que prestarão os atendimentos.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Colaboradores).
 
 ### 5. Gerenciar Atendimentos
-O sistema deve realizar a exibição dos atendimentos agendados para o dia.
+O sistema deve realizar a gerência dos atendimentos prestados.
 
 Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Atendimentos).
