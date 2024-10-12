@@ -1,11 +1,11 @@
-Este caso de uso ocorre quando o usuário deseja realizar a criação, modificação ou exclusão de um agendamento.
+Este caso de uso ocorre quando o usuário acessa a barra de navegação e aperta no campo Colaboradores.
 Para maiores informações sobre o requisito, consulte o [RF04](https://github.com/Crispim14/Agendator/wiki/RF04)
 
 ## Autores
-Usuário
+Usuário.
 
 ## Pré-Condição
-O sistema deve ter sido iniciado.
+O usuário deve acessar a aba Colaboradores.
 
 ## Pós-Condição
-O sistema deve voltar à tela inicial
+Não há.
