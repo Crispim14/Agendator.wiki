@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF05](https://github.c
 Usuário.
 
 ## Pré-Condição
-O usuário deve acessar a aba Atendimentos.
+O usuário deve acessar a aba Atendimentos no caso de visualização. Para registro de atendimento, é necessário que haja um agendamento, o usuário visualizado o mesmo e apertado o botão `Registrar Atendimento`.
 
 ## Pós-Condição
-O sistema deve retornar à tela inicial.
+O sistema deve retornar à tela inicial no caso de registro de atendimento.
