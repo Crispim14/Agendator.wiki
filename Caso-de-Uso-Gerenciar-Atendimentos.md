@@ -8,4 +8,4 @@ Usuário.
 O usuário deve acessar a aba Atendimentos no caso de visualização. Para registro de atendimento, é necessário que haja um agendamento, o usuário visualizado o mesmo e apertado o botão `Registrar Atendimento`.
 
 ## Pós-Condição
-O sistema deve retornar à tela inicial no caso de registro de atendimento.
+O sistema deve retornar à tela inicial.
