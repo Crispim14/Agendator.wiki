@@ -26,4 +26,4 @@ O sistema deve ser escrito na linguagem JavaScript, utilizando o framework Expo 
 A implantação do banco de dados deve ser realizada, nativamente, no SQLite, sendo projetado para ser executado em em plataformas mobile(Android e IOS).
 
 ## RNF03 - Sistema operacional
-O sistema deve ser executado no Android, a partir da versão 6.0. Além disso, o mesmo pode também ser executado no IOS a partir da versão 15.8.1.
+O sistema deve ser executado no Android, a partir da versão 8.0. Além disso, o mesmo pode também ser executado no IOS a partir da versão 15.8.1.
