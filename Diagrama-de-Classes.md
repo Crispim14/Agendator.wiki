@@ -1,6 +1,6 @@
 A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
-![image](https://github.com/user-attachments/assets/aee239ac-d11e-4576-b78b-52fc92553354)
+![image](https://github.com/user-attachments/assets/25542105-6023-45c3-80d1-eccb448ff655)
 
 
 ## Agendator
