@@ -36,7 +36,7 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 ### 7. Gerenciar Ramo de Atividade
 O sistema deve realizar a gerência dos atendimentos prestados.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Colaboradores).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Ramo-de-Atividade).
 
 ### 8. Gerenciar Tema
 O sistema deve realizar a gerência dos atendimentos prestados.
