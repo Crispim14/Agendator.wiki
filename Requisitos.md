@@ -16,6 +16,15 @@ Responsável pelo cadastro e alocação dos colaboradores. Consulte [aqui](https
 ## RF05 - Gerenciar Atendimentos
 Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Atendimentos) para mais detalhes.
 
+## RF06 - Primeira Utilização
+Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Primeira-Utiliza%C3%A7%C3%A3o) para mais detalhes.
+
+## RF07 - Gerenciar Ramo de Atividade
+Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Ramo-de-Atividade) para mais detalhes.
+
+## RF08 - Gerenciar Tema
+Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema) para mais detalhes.
+
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
 
