@@ -31,7 +31,7 @@ O sistema deve realizar a gerência dos atendimentos prestados.
 ### 6. Primeira utilização
 O sistema deve realizar a gerência dos atendimentos prestados.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Colaboradores).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Primeira-Utiliza%C3%A7%C3%A3o).
 
 ### 7. Gerenciar Ramo de Atividade
 O sistema deve realizar a gerência dos atendimentos prestados.
