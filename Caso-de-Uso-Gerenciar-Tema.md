@@ -1,11 +1,11 @@
-Este caso de uso ocorre quando o usuário deseja realizar a criação, modificação ou exclusão de um agendamento.
+Este caso de uso ocorre quando o usuário deseja realizar personalização visual do tema do aplicativo.
 Para maiores informações sobre o requisito, consulte o [RF08](https://github.com/Crispim14/Agendator/wiki/RF08)
 
 ## Autores
 Usuário
 
 ## Pré-Condição
-O sistema deve ter sido iniciado.
+O sistema deve ter sido iniciado e o usuário acessado as configurações do aplicativo.
 
 ## Pós-Condição
-O sistema deve voltar à tela inicial
+Não há
