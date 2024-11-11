@@ -41,6 +41,6 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 ### 8. Gerenciar Tema
 O sistema deve realizar a gerência dos atendimentos prestados.
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Colaboradores).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema).
 
 
