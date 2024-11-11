@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF08](https://github.c
 Usuário
 
 ## Pré-Condição
-O sistema deve ter sido iniciado e o usuário acessado as configurações do aplicativo.
+O sistema deve ter sido iniciado e o usuário acessado a tela de  configurações do aplicativo.
 
 ## Pós-Condição
 Não há
