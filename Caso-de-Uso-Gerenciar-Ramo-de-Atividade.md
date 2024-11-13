@@ -1,11 +1,11 @@
-Este caso de uso ocorre quando o usuário deseja realizar a criação, modificação ou exclusão de um agendamento.
+Este requisito é executado quando o usuário realiza o cadastro inicial do ramo de atividade do seu negócio ou quando importa serviços de outros ramos de atividade.
 Para maiores informações sobre o requisito, consulte o [RF07](https://github.com/Crispim14/Agendator/wiki/RF07)
 
 ## Autores
 Usuário
 
 ## Pré-Condição
-O sistema deve ter sido iniciado.
+O sistema deve ter sido iniciado (no caso do primeiro acesso) ou o usuário deve ter acessado a tela de edição de cadastro do negócio.
 
 ## Pós-Condição
-O sistema deve voltar à tela inicial
+Após a importação ou edição dos serviços, o sistema deve redirecionar o usuário de volta à HomeScreen.
