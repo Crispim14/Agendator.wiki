@@ -1,4 +1,5 @@
 A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
+
 Imagem atualizada do diagrama de classe.
 
 
