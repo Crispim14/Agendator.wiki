@@ -20,10 +20,10 @@ Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com
 Referente ao primeiro uso da aplicação. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Primeira-Utiliza%C3%A7%C3%A3o) para mais detalhes.
 
 ## RF07 - Gerenciar Ramo de Atividade
-Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Ramo-de-Atividade) para mais detalhes.
+Realiza o gerenciamento do ramo de atividade e seus serviços vinculados. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Ramo-de-Atividade) para mais detalhes.
 
 ## RF08 - Gerenciar Tema
-Realiza toda a manutenção dos atendimentos. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema) para mais detalhes.
+Realiza toda a manutenção do tema da aplicação. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema) para mais detalhes.
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
