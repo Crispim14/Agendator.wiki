@@ -27,6 +27,7 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 
 ### 5. Gerenciar Atendimentos
 O sistema deve realizar a gerência dos atendimentos prestados.
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Atendimentos).
 
 ### 6. Primeira utilização
 Referente a primeira inicialização do aplicativo.
