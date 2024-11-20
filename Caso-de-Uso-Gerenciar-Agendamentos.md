@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF01](https://github.c
 Usuário
 
 ## Pré-Condição
-O sistema deve ter sido iniciado.
+O sistema deve ter sido iniciado e o usuário apertado no botão `Novo agendamento` no caso da criação. Para modificar ou excluir, o usuário deve apertar no agendamento desejado.
 
 ## Pós-Condição
-O sistema deve voltar à tela inicial
+O sistema deve redirecionar o usuário de volta à HomeScreen.
