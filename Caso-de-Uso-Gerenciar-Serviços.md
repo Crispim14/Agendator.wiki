@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF03](https://github.c
 Usuário.
 
 ## Pré-Condição
-O usuário deve acessar a aba de serviços.
+O sistema deve estar ativo, e o usuário deve acessar a aba `Serviços`.
 
 
 ## Pós-Condição
