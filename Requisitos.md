@@ -8,7 +8,7 @@ Realiza toda a manutenção dos agendamentos, sendo a criação, edição e excl
 Responsável por realizar a exibição de todos os agendamentos do dia selecionado. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Listar-Agendamentos-do-Dia) para mais detalhes.
 
 ## RF03 - Manutenção de Serviços
-Responsável por realizar o gerenciamento dos serviços, sendo a criação, edição e exclusão. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Manuten%C3%A7%C3%A3o-de-Servi%C3%A7os) para mais detalhes.
+Responsável por realizar o gerenciamento dos serviços, sendo a criação, edição e exclusão. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Servi%C3%A7os) para mais detalhes.
 
 ## RF04 - Gerenciar Colaboradores
 Responsável pelo cadastro e alocação dos colaboradores. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Colaboradores) para mais detalhes.
