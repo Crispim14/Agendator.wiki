@@ -25,6 +25,18 @@ Realiza o gerenciamento do ramo de atividade e seus serviços vinculados. Consul
 ## RF08 - Gerenciar Tema
 Realiza toda a manutenção do tema da aplicação. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema) para mais detalhes.
 
+## RF09 - Enviar Mensagem ao Cliente
+Realiza o envio de mensagem ao cliente referente a seu agendamento. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Enviar-Mensagem-ao-Cliente) para mais detalhes.
+
+## RF10 - Gerar Relatório de Clientes
+Referente ao relatório de clientes. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerar-Relat%C3%B3rio-de-Clientes) para mais detalhes.
+
+## RF11 - Gerenciar Backup
+Realiza a manutenção dos backups. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Backup) para mais detalhes.
+
+## RF12 - Reinicializar Sistema
+Realiza a reinicialização da aplicação. Consulte [aqui](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Reinicializar-Sistema) para mais detalhes.
+
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
 
