@@ -1,5 +1,5 @@
 Este caso de uso ocorre quando o .
-Para maiores informações sobre o requisito, consulte o [RF09](https://github.com/Crispim14/Agendator/wiki/RF08)
+Para maiores informações sobre o requisito, consulte o [RF09](https://github.com/Crispim14/Agendator/wiki/RF09)
 
 ## Autores
 Usuário
