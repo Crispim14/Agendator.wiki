@@ -53,17 +53,17 @@ Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.c
 ### 10. Gerar Relatório de Clientes
 O sistema deve realizar o gerenciamento do tema;
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerar-Relat%C3%B3rio-de-Clientes).
 
 ### 11. Gerenciar Backup
 O sistema deve realizar o gerenciamento do tema;
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Backup).
 
 ### 12. Reinicializar Sistema
 O sistema deve realizar o gerenciamento do tema;
 
-Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Gerenciar-Tema).
+Para mais detalhes, consulte o [detalhamento deste caso de uso](https://github.com/Crispim14/Agendator/wiki/Caso-de-Uso-Reinicializar-Sistema).
 
 
 
