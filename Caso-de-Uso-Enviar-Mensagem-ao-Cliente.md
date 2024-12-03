@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF09](https://github.c
 Usuário
 
 ## Pré-Condição
-O sistema deve ter sido iniciado, e um agendamento cadastrado.
+O sistema deve estar iniciado, um agendamento deve ter sido cadastrado e o usuário deve ter visualizado o agendamento.
 
 ## Pós-Condição
 Não há
