@@ -3,7 +3,7 @@
 A base de dados do sistema deve possuir o nome DBAgendator. Ela deve estar contida no SQLite e deve ser executada  nativamente. A conexão com o banco de dados deve ser feita através do arquivo `scheduleDB`.
 # Diagrama Relacional de Banco de Dados
 
-![image](https://github.com/user-attachments/assets/2369e309-a62a-48f5-b188-a206aa45231b)
+![image](https://github.com/user-attachments/assets/76d01128-0e55-41f1-abdf-cebd2825d3f5)
 
 
 # Tabelas 
