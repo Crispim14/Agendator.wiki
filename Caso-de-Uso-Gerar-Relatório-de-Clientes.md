@@ -5,7 +5,7 @@ Para maiores informações sobre o requisito, consulte o [RF10](https://github.c
 Usuário
 
 ## Pré-Condição
-O sistema deve estar iniciado, o usuário deve ter acessado a tela de relatórios e deve ter sido registrado algum atendimento.
+O sistema deve estar iniciado, o usuário deve ter acessado a tela de relatórios.
 
 ## Pós-Condição
 Não há
