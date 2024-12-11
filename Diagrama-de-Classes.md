@@ -1,6 +1,7 @@
 A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
-![image](https://github.com/user-attachments/assets/d938f5d7-1ccd-47ab-a08a-d4fd253a4201)
+![image](https://github.com/user-attachments/assets/1d553b86-ca0a-4aa4-8810-4fd94454d944)
+
 
 ## Agendator
 
@@ -406,5 +407,140 @@ Componente para gerenciar a criação, edição e exclusão de serviços. Permit
 
 - Exibe campos de texto para nome e descrição do serviço, um checkbox para marcar como favorito e botões para limpar, salvar e excluir o serviço.
 - Mostra mensagens de erro, se houver.
+
+## Reports
+Classe responsável por permitir que o usuário filtre e visualize relatórios de agendamentos baseados em diferentes parâmetros como data, dias, mês, ano ou um intervalo específico.
+
+**Atributos Privados:**
+- `date`: Data atual selecionada para filtro.
+- `year`: Ano atual selecionado para filtro.
+- `dados`: Lista dos dados recuperados após filtro.
+- `name`: Nome utilizado para filtragem dos dados.
+- `dias`: Número de dias usados para filtragem dos dados.
+- `dataRange1`: Data de início do intervalo para filtragem.
+- `dataRange2`: Data de fim do intervalo para filtragem.
+- `showDatePicker`: Estado para controle do seletor de data.
+- `showDatePickerYear`: Estado para controle do seletor de ano.
+- `showDataRangePicker1`: Estado para controle do seletor de data de início do intervalo.
+- `showDataRangePicker2`: Estado para controle do seletor de data de fim do intervalo.
+
+**Métodos:**
+- `onChangeDate(event, selectedDate) -> void`: Atualiza a data selecionada.
+  - **Entrada**: `event` (objeto), `selectedDate` (Date) - Data selecionada pelo usuário.
+  - **Retorno**: N/A.
+  
+- `onChangeYear(event, selectedYear) -> void`: Atualiza o ano selecionado.
+  - **Entrada**: `event` (objeto), `selectedYear` (Date) - Ano selecionado pelo usuário.
+  - **Retorno**: N/A.
+  
+- `onChangeDataRange1(event, selectedDate) -> void`: Atualiza a data de início para o intervalo de filtragem.
+  - **Entrada**: `event` (objeto), `selectedDate` (Date) - Data de início selecionada.
+  - **Retorno**: N/A.
+  
+- `onChangeDataRange2(event, selectedDate) -> void`: Atualiza a data de fim para o intervalo de filtragem.
+  - **Entrada**: `event` (objeto), `selectedDate` (Date) - Data de fim selecionada.
+  - **Retorno**: N/A.
+  
+- `MesEAno() -> void`: Filtra os dados pelo mês e ano selecionados.
+  - **Retorno**: N/A.
+
+- `FiltarPorDias() -> void`: Filtra os dados pelo número de dias especificado.
+  - **Retorno**: N/A.
+
+- `FiltarPorAno() -> void`: Filtra os dados pelo ano especificado.
+  - **Retorno**: N/A.
+
+- `FiltarRange() -> void`: Filtra os dados pelo intervalo de datas especificado.
+  - **Retorno**: N/A.
+
+**Exibição**
+A interface do componente exibe campos para inserir nome, selecionar data, ano, um número de dias, ou definir um intervalo de datas. Inclui botões para aplicar filtros especificados, e os resultados dos filtros são exibidos após sua aplicação.
+
+## ReportsScreen
+Classe responsável por permitir que o usuário filtre e visualize relatórios de agendamentos baseados em diferentes parâmetros como data, dias, mês, ano ou um intervalo específico.
+
+**Atributos Privados:**
+- `date`: Data atual selecionada para o filtro.
+- `year`: Ano atual selecionado para o filtro.
+- `dados`: Lista de dados filtrados que serão exibidos.
+- `name`: Nome utilizado para filtrar os dados.
+- `dias`: Número de dias usados para filtrar os dados.
+- `dataRange1`: Início do intervalo de datas para o filtro.
+- `dataRange2`: Fim do intervalo de datas para o filtro.
+- `showDatePicker`: Estado que controla a exibição do seletor de data.
+- `showDatePickerYear`: Estado que controla a exibição do seletor de ano.
+- `showDataRangePicker1`: Estado que controla a exibição do seletor para a data inicial do intervalo.
+- `showDataRangePicker2`: Estado que controla a exibição do seletor para a data final do intervalo.
+
+**Métodos:**
+
+* `onChangeDate(event, selectedDate) -> void`: Atualiza a data selecionada.
+  * **Entrada**: `event` (objeto), `selectedDate` (Date) - Data escolhida pelo usuário.
+  * **Retorno**: N/A.
+
+* `onChangeYear(event, selectedDate) -> void`: Atualiza o ano selecionado.
+  * **Entrada**: `event` (objeto), `selectedDate` (Date) - Ano escolhido pelo usuário.
+  * **Retorno**: N/A.
+
+* `onChangeDataRange1(event, selectedDate) -> void`: Atualiza o início do intervalo de datas selecionado.
+  * **Entrada**: `event` (objeto), `selectedDate` (Date) - Data inicial escolhida.
+  * **Retorno**: N/A.
+
+* `onChangeDataRange2(event, selectedDate) -> void`: Atualiza o final do intervalo de datas selecionado.
+  * **Entrada**: `event` (objeto), `selectedDate` (Date) - Data final escolhida.
+  * **Retorno**: N/A.
+
+* `MesEAno() -> void`: Filtra os dados pelo mês e ano especificados.
+  * **Retorno**: N/A.
+
+* `FiltarPorDias() -> void`: Filtra os dados pelo número de dias especificado.
+  * **Retorno**: N/A.
+
+* `FiltarPorAno() -> void`: Filtra os dados pelo ano especificado.
+  * **Retorno**: N/A.
+
+* `FiltarRange() -> void`: Filtra os dados pelo intervalo de datas especificado.
+  * **Retorno**: N/A.
+
+**Exibição**
+
+A interface da tela inclui campos para entrada de nome, seleção de data, ano, número de dias, ou definição de intervalo de datas, incluindo botões para aplicar os filtros especificados. Os resultados são exibidos na tela após a aplicação dos filtros.
+
+## SettingsScreen
+Classe responsável por gerenciar as configurações relacionadas ao aplicativo, permitindo a autenticação e reinicialização do sistema, e oferecendo a capacidade de personalizar a mensagem padrão de notificação.
+
+**Atributos Privados:**
+- `isAuthenticated`: Indica se a autenticação foi bem-sucedida.
+- `userConfig`: Configurações do usuário relacionadas à mensagem padrão.
+- `msg`: Mensagem padrão atual.
+- `defaultMessage`: Modelo da mensagem padrão que pode ser personalizada.
+
+**Métodos:**
+- `showToast(text) -> void`: Exibe uma mensagem breve de notificação.
+  - **Entrada**: `text` (string) - Texto para notificação.
+  - **Retorno**: N/A.
+
+- `handleAuthentication() -> void`: Lida com a autenticação do usuário utilizando biometria ou PIN.
+  - **Retorno**: N/A.
+
+- `verifyAccess() -> void`: Verifica o acesso nos registros do banco de dados.
+  - **Retorno**: N/A.
+
+- `handleResetar() -> void`: Executa a reinicialização dos dados do sistema, limpa tabelas e cria novas.
+  - **Retorno**: N/A.
+
+- `updateUserConfig(newConfig) -> void`: Atualiza as configurações de usuário.
+  - **Entrada**: `newConfig` (objeto) - Novas configurações a serem aplicadas.
+  - **Retorno**: N/A.
+
+- `updateUserSettigns() -> void`: Atualiza as definições de usuário no banco de dados.
+  - **Retorno**: N/A.
+
+- `handleMessageChange(newMessage) -> void`: Manipula mudanças na mensagem padrão para notificações.
+  - **Entrada**: `newMessage` (string) - Nova mensagem definida pelo usuário.
+  - **Retorno**: N/A.
+
+**Exibição**
+A interface da tela de configurações inclui botões para reinicializar o sistema e atualizar as configurações, um campo de entrada para personalizar a mensagem padrão, e instruções detalhadas para a personalização correta da mensagem. O design da interface segue o tema escolhido pelo usuário, proporcionando uma experiência de usuário coesa e tematicamente integrada.
 
 
