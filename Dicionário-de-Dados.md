@@ -1,6 +1,6 @@
 # Base de dados
 
-A base de dados do sistema deve possuir o nome DBAgendator. Ela deve estar contida no SQLite e deve ser executada  nativamente. A conexão com o banco de dados deve ser feita através do arquivo `scheduleDB`.
+A base de dados do sistema deve possuir o nome DBCompras. Ela deve estar contida no SQLite e deve ser executada  nativamente. A conexão com o banco de dados deve ser feita através do arquivo `DBCompras`.
 # Diagrama Relacional de Banco de Dados
 
 ![image](https://github.com/user-attachments/assets/11c37e29-009b-4318-8baa-190146af6c77)
